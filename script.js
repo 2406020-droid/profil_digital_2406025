@@ -10,9 +10,7 @@ const backToTop = document.getElementById("backToTop");
 
 const navLinks = Array.from(document.querySelectorAll(".nav-link"));
 
-const sections = navLinks
-  .map((link) => document.querySelector(link.getAttribute("href")))
-  .filter(Boolean);
+const sections = navLinks.map((link) => document.querySelector(link.getAttribute("href"))).filter(Boolean);
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
@@ -52,8 +50,7 @@ function scrollToSection(id, smooth = true) {
 
   if (!target) return;
 
-  const targetPosition =
-    target.getBoundingClientRect().top + window.scrollY - getNavbarHeight() - SCROLL_GAP;
+  const targetPosition = target.getBoundingClientRect().top + window.scrollY - getNavbarHeight() - SCROLL_GAP;
 
   window.scrollTo({
     top: Math.max(targetPosition, 0),
@@ -186,9 +183,7 @@ function updateActiveLink() {
   });
 
   /* Saat sudah di dasar halaman, aktifkan menu terakhir */
-  const atBottom =
-    window.innerHeight + scrollPosition >=
-    document.documentElement.scrollHeight - 2;
+  const atBottom = window.innerHeight + scrollPosition >= document.documentElement.scrollHeight - 2;
 
   if (atBottom && sections.length) {
     current = sections[sections.length - 1].id;
@@ -201,9 +196,7 @@ function updateActiveLink() {
    NAVBAR, PROGRES SCROLL, TOMBOL ATAS
 ======================================== */
 
-const revealElements = Array.from(
-  document.querySelectorAll(".reveal, .reveal-left, .reveal-right"),
-);
+const revealElements = Array.from(document.querySelectorAll(".reveal, .reveal-left, .reveal-right"));
 
 let ticking = false;
 
@@ -217,8 +210,7 @@ function updatePageState() {
 
   /* Indikator progres scroll */
   if (scrollProgress) {
-    const maxScroll =
-      document.documentElement.scrollHeight - window.innerHeight;
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
 
     const progress = maxScroll > 0 ? (scrollPosition / maxScroll) * 100 : 0;
 
@@ -232,10 +224,7 @@ function updatePageState() {
 
   /* Tampilkan elemen yang sudah terlewati (misal setelah reload) */
   revealElements.forEach((element) => {
-    if (
-      !element.classList.contains("show") &&
-      element.getBoundingClientRect().bottom < 0
-    ) {
+    if (!element.classList.contains("show") && element.getBoundingClientRect().bottom < 0) {
       element.classList.add("show");
     }
   });
@@ -247,13 +236,7 @@ function updatePageState() {
     if (!target) {
       scrollLockedTo = null;
     } else {
-      const targetPosition = Math.max(
-        target.getBoundingClientRect().top +
-          scrollPosition -
-          getNavbarHeight() -
-          SCROLL_GAP,
-        0,
-      );
+      const targetPosition = Math.max(target.getBoundingClientRect().top + scrollPosition - getNavbarHeight() - SCROLL_GAP, 0);
 
       if (Math.abs(scrollPosition - targetPosition) < 4) {
         scrollLockedTo = null;
@@ -503,7 +486,7 @@ if (bgCanvas && !reduceMotion.matches) {
     particlesConnected.forEach(([a, b, dist]) => {
       const alpha = 1 - dist / linkDistance;
 
-      ctx.strokeStyle = `rgba(47, 128, 255, ${alpha * 0.22})`;
+      ctx.strokeStyle = `rgba(91, 116, 136, ${alpha * 0.22})`;
       ctx.lineWidth = 1;
 
       ctx.beginPath();
@@ -519,9 +502,7 @@ if (bgCanvas && !reduceMotion.matches) {
       const nearCursor = CURSOR.active && Math.hypot(dx, dy) < 150;
 
       /* Partikel lebih terang saat dekat kursor */
-      ctx.fillStyle = nearCursor
-        ? "rgba(47, 128, 255, 0.85)"
-        : "rgba(47, 128, 255, 0.38)";
+      ctx.fillStyle = nearCursor ? "rgba(91, 116, 136, 0.85)" : "rgba(91, 116, 136, 0.38)";
 
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
@@ -546,7 +527,7 @@ if (bgCanvas && !reduceMotion.matches) {
 
   function drawRipples() {
     ripples.forEach((ripple) => {
-      ctx.strokeStyle = `rgba(47, 128, 255, ${ripple.alpha})`;
+      ctx.strokeStyle = `rgba(91, 116, 136, ${ripple.alpha})`;
       ctx.lineWidth = 1.5;
 
       ctx.beginPath();

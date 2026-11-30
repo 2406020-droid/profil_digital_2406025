@@ -305,13 +305,7 @@ button:focus-visible {
 ======================================== */
 
 .home {
-  background:
-    radial-gradient(
-      circle at 80% 30%,
-      rgba(47, 128, 255, 0.14),
-      transparent 34%
-    ),
-    linear-gradient(135deg, rgba(248, 251, 255, 0.82), rgba(237, 245, 255, 0.82));
+  background: radial-gradient(circle at 80% 30%, rgba(47, 128, 255, 0.14), transparent 34%), linear-gradient(135deg, rgba(248, 251, 255, 0.82), rgba(237, 245, 255, 0.82));
 
   display: flex;
   align-items: center;
@@ -887,11 +881,7 @@ button:focus-visible {
 ======================================== */
 
 .prodi {
-  background: linear-gradient(
-    135deg,
-    rgba(245, 249, 255, 0.8),
-    rgba(234, 243, 255, 0.8)
-  );
+  background: linear-gradient(135deg, rgba(245, 249, 255, 0.8), rgba(234, 243, 255, 0.8));
 }
 
 /* CONTENT */
@@ -1386,5 +1376,497 @@ footer {
   .js .reveal-right {
     opacity: 1;
     transform: none;
+  }
+}
+
+/* IDENTITAS VISUAL ABU-ABU DAN BIRU */
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: #f3f3f3;
+  color: #242424;
+}
+
+.logo {
+  font-size: clamp(15px, 2vw, 21px);
+}
+
+::selection {
+  background: #d1d1d1;
+  color: #202020;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline-color: #5b7488;
+}
+
+::-webkit-scrollbar-track {
+  background: #e8e8e8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a7a7a7;
+  border-color: #e8e8e8;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5b7488;
+}
+
+.navbar,
+.navbar.scrolled {
+  background: rgba(35, 42, 50, 0.97);
+}
+
+.nav-toggle:hover {
+  background: rgba(91, 116, 136, 0.2);
+  border-color: #8799a8;
+}
+
+.nav-link:hover,
+.nav-link.active,
+.logo i,
+.small-title,
+.home-content h1 span,
+.section-header > span,
+.section-header h2 strong,
+.biodata-info > h3 i,
+.prodi-icon,
+.skill-card i {
+  color: #5b7488;
+}
+
+.navbar.scrolled {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.scroll-progress {
+  background: linear-gradient(90deg, #5b7488, #a9b8c4);
+}
+
+.logo i,
+.nav-link:hover,
+.nav-link.active,
+.nav-link::after,
+.nav-toggle:hover,
+.small-title,
+.home-content h1 span,
+.section-header > span,
+.section-header h2 strong,
+.biodata-info > h3 i,
+.prodi-icon,
+.skill-card i,
+.footer-line {
+  color: #5b7488;
+}
+
+.nav-link::after,
+.footer-line {
+  background: #5b7488;
+}
+
+.nav-link {
+  color: #e3e3e3;
+}
+
+.home {
+  background: radial-gradient(circle at 80% 30%, rgba(91, 116, 136, 0.12), transparent 34%), linear-gradient(135deg, rgba(247, 247, 247, 0.88), rgba(229, 229, 229, 0.88));
+}
+
+.home-badge {
+  background: #e8e8e8;
+  border-color: #c9c9c9;
+  color: #5b7488;
+}
+
+.badge-dot {
+  background: #5b7488;
+  box-shadow: 0 0 0 4px rgba(91, 116, 136, 0.16);
+}
+
+@keyframes badgePulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 4px rgba(91, 116, 136, 0.16);
+  }
+
+  50% {
+    box-shadow: 0 0 0 8px rgba(91, 116, 136, 0.06);
+  }
+}
+
+.home-content h1 {
+  color: #202020;
+}
+
+.home-content h1 span,
+.small-title,
+.section-header > span,
+.section-header h2 strong,
+.biodata-info > h3 i,
+.prodi-icon,
+.skill-card i,
+.info-icon {
+  color: #5b7488;
+}
+
+.home-content h2 {
+  color: #444;
+}
+
+.home-content > p,
+.prodi-description p,
+.skill-card p {
+  color: #555;
+}
+
+.image-background {
+  background: linear-gradient(145deg, #a9b8c4, #5b7488);
+  border-radius: 30px 90px 30px 90px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+}
+
+.scroll-hint {
+  color: #555;
+}
+
+.scroll-hint:hover {
+  color: #5b7488;
+}
+
+.biodata {
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.profile-card {
+  background: linear-gradient(145deg, #252525, #484848);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.17);
+}
+
+.profile-card > span {
+  color: #d0d0d0;
+}
+
+.profile-card > .profile-status {
+  background: rgba(169, 184, 196, 0.12);
+  border-color: rgba(169, 184, 196, 0.35);
+  color: #d3dde5;
+}
+
+.social a:hover,
+.info-icon,
+.prodi-icon {
+  background: #e5e5e5;
+}
+
+.social a:hover {
+  color: #222;
+}
+
+.info-item {
+  background: #f5f5f5;
+  border-color: #e4e4e4;
+}
+
+.info-item:hover,
+.skill-card:hover {
+  border-color: #8799a8;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.info-item p {
+  color: #242424;
+}
+
+.prodi {
+  background: linear-gradient(135deg, rgba(244, 244, 244, 0.9), rgba(226, 226, 226, 0.9));
+}
+
+.prodi-description,
+.skill-card {
+  background: #fff;
+}
+
+.prodi-facts {
+  border-top-color: #d4d4d4;
+}
+
+.prodi-facts p {
+  color: #242424;
+}
+
+.footer-line {
+  background: #5b7488;
+}
+
+.back-to-top {
+  background: linear-gradient(135deg, #7890a3, #526b80);
+  box-shadow: 0 12px 28px rgba(82, 107, 128, 0.3);
+}
+
+.back-to-top:hover {
+  background: linear-gradient(135deg, #5b7488, #455d70);
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    background: rgba(35, 42, 50, 0.98);
+  }
+
+  .nav-menu li a:hover,
+  .nav-menu li a.active {
+    background: rgba(91, 116, 136, 0.22);
+  }
+}
+
+/* RINCIAN INFORMASI PRIBADI */
+.home-container {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 1000px;
+}
+
+.biodata-info {
+  padding: 18px 10px;
+}
+
+.biodata-info > h3 {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #dfe3e7;
+}
+
+.info-grid {
+  grid-template-columns: 1fr;
+  gap: 0;
+  counter-reset: profile-info;
+}
+
+.info-item {
+  counter-increment: profile-info;
+  position: relative;
+  display: grid;
+  grid-template-columns: 32px 44px minmax(120px, 0.8fr) minmax(170px, 1.2fr);
+  gap: 12px;
+  align-items: center;
+  padding: 16px 10px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #e2e5e8;
+  border-radius: 0;
+  transition: background 0.25s;
+}
+
+.info-item::before {
+  content: counter(profile-info, decimal-leading-zero);
+  color: #7c8791;
+  font-size: 12px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.info-item:hover {
+  transform: none;
+  background: #f0f3f5;
+  border-color: #e2e5e8;
+  box-shadow: none;
+}
+
+.info-item > div:last-child {
+  display: contents;
+}
+
+.info-icon {
+  width: 38px;
+  height: 38px;
+  background: #e8edf1;
+  color: #5b7488;
+}
+
+.info-item span {
+  grid-column: 3;
+  color: #66717b;
+  font-size: 12px;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.info-item p {
+  grid-column: 4;
+  color: #24292e;
+  font-size: 15px;
+  font-weight: 650;
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .info-item {
+    grid-template-columns: 24px 38px minmax(0, 1fr);
+    gap: 10px;
+    padding: 14px 4px;
+  }
+
+  .info-item span {
+    grid-column: 3;
+    grid-row: 1;
+    align-self: end;
+  }
+
+  .info-item p {
+    grid-column: 3;
+    grid-row: 2;
+    text-align: left;
+  }
+}
+
+/* TATA LETAK BIDANG JARINGAN */
+.prodi {
+  background: linear-gradient(145deg, #f1f3f5, #e6eaed);
+}
+
+.prodi-content {
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.prodi-description {
+  position: relative;
+  z-index: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 38px;
+  color: #f5f7f9;
+  background: linear-gradient(145deg, #34424e, #465663);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 22px 48px rgba(37, 49, 59, 0.16);
+}
+
+.prodi-description::after {
+  position: absolute;
+  z-index: -1;
+  top: -90px;
+  right: -100px;
+  width: 280px;
+  height: 280px;
+  border: 1px solid rgba(219, 230, 238, 0.12);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 28px rgba(219, 230, 238, 0.04),
+    0 0 0 58px rgba(219, 230, 238, 0.035);
+  content: "";
+  pointer-events: none;
+}
+
+.prodi-description .prodi-icon {
+  display: grid;
+  place-items: center;
+  color: #d7e1e8;
+  background: rgba(235, 241, 245, 0.12);
+  border: 1px solid rgba(235, 241, 245, 0.2);
+}
+
+.prodi-description h3 {
+  color: #fff;
+}
+
+.prodi-description p {
+  color: #d5dde3;
+}
+
+.prodi-description .prodi-facts {
+  margin-top: auto;
+  padding-top: 24px;
+  border-top: 1px solid rgba(235, 241, 245, 0.2);
+}
+
+.prodi-description .prodi-facts span {
+  color: #b8c5ce;
+}
+
+.prodi-description .prodi-facts p {
+  margin-bottom: 0;
+  color: #fff;
+}
+
+.prodi-skills {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: center;
+  gap: 16px;
+  counter-reset: network-skill;
+}
+
+.skill-card {
+  position: relative;
+  min-height: 205px;
+  padding: 24px;
+  background: linear-gradient(150deg, #fff, #f8f9fa);
+  border: 1px solid #e0e5e9;
+  border-radius: 20px;
+  box-shadow: 0 10px 24px rgba(44, 58, 69, 0.045);
+  counter-increment: network-skill;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.skill-card::before {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: #8d9ba6;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  content: "0" counter(network-skill);
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  border-color: #9aabb8;
+  box-shadow: 0 18px 34px rgba(44, 58, 69, 0.11);
+}
+
+.skill-card i {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 20px;
+  place-items: center;
+  color: #5b7488;
+  background: #e8edf1;
+  border-radius: 14px;
+  font-size: 22px;
+}
+
+.skill-card h3 {
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+
+.skill-card p {
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .prodi-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .prodi-description {
+    padding: 28px;
+  }
+
+  .prodi-skills {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card {
+    min-height: 0;
   }
 }
